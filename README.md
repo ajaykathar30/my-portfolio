@@ -1,16 +1,80 @@
-# React + Vite
+# Ajay Kathar — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal, modern personal portfolio website showcasing full-stack web applications, AI agent projects, competitive programming achievements, and technical skills.
 
-Currently, two official plugins are available:
+Built with **React 19**, **Vite**, and **Custom CSS** featuring a dark/light mode toggle, scroll progress indicator, and smooth typography.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Minimalist Aesthetic**: Clean typography using Courier Prime & Inter font pairings with curated light/dark themes.
+- **Default Dark Mode**: Automatic dark theme on load with interactive mode toggling.
+- **Scroll Progress Bar**: Subtle top indicator tracking reading progress down the page.
+- **Featured Projects Section**: Highlighting full-stack and AI applications with live demo & source code links.
+- **Skills & Achievements Grid**: Organized breakdown of technical languages, frameworks, databases, tools, and competitive programming ranks.
+- **Fully Responsive**: Optimized for desktop, tablet, and mobile browsers.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend**: React 19, Vite
+- **Styling**: Vanilla CSS, Flexbox/Grid layout system
+- **Deployment & Tooling**: Git, GitHub, ESLint
+
+---
+
+## 💻 Featured Projects
+
+1. **Jobify**  
+   *An AI-powered job portal that connects job seekers with recruiters by streamlining resume analysis, candidate ranking, and hiring insights in one platform.*  
+   `React` · `Node.js` · `MongoDB` · `TailwindCSS`
+
+2. **Biomedical Research Copilot**  
+   *An AI assistant that brings together research on drugs, diseases, and medical findings into a single chat conversation, eliminating the hassle of searching across multiple separate sources.*  
+   `FastAPI` · `LangGraph` · `PostgreSQL` · `React`
+
+3. **AutoFlow**  
+   *Automated social media pipeline that scrapes trending news, synthesizes visual cards via Gemini, and publishes to Instagram automatically.*  
+   `LangGraph` · `Gemini` · `MongoDB` · `Playwright`
+
+---
+
+## 🏆 Competitive Programming & Achievements
+
+- **Codeforces Specialist** — Rating 1484 (50+ contests)
+- **LeetCode Knight** — Peak 1868 (1000+ problems solved)
+- **CodeChef 3-Star** — Rank 144 (Starter 178)
+
+---
+
+## 📦 Getting Started
+
+To run this portfolio locally on your machine:
+
+```bash
+# Clone the repository
+git clone https://github.com/ajaykathar30/my-portfolio.git
+
+# Navigate to project directory
+cd my-portfolio
+
+# Install dependencies
+npm install
+
+# Start local development server
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## 📄 License
+
+Created by [Ajay Kathar](https://github.com/ajaykathar30).
